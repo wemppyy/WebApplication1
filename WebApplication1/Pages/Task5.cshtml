@@ -1,0 +1,10 @@
+﻿@page
+@model WebApplication1.Pages.Task5Model
+@{
+}
+
+<div>
+    <h1>@Model.Cytaty[@Model.RandomNumber].Author</h1>
+    <p>"@Model.Cytaty[@Model.RandomNumber].Text"</p>
+    <img src="@Model.Cytaty[@Model.RandomNumber].AuthorImageUrl" alt="Author Image" width="200" />
+</div>
